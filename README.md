@@ -40,11 +40,15 @@
 
 </div>
 
-<!-- <div>
-  <a href="https://github.com/Davekibh/Background-generator">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Davekibh&repo=Background-generator&theme=tokyonight" />
+<div>
+  <a href="https://github.com/JuanP-Lopez/Karina.Api">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JuanP-Lopez&repo=Karina.Api&theme=tokyonight" />
   </a>
-</div> -->
+
+  <a href="https://github.com/JuanP-Lopez/quickpass">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JuanP-Lopez&repo=quickpass&theme=tokyonight" />
+  </a>
+</div>
 
 <hr>
 <h3 align="center">Tech Stack</h3>
