@@ -40,7 +40,7 @@
 
 </div>
 
-<div>
+<!-- <div>
   <a href="https://github.com/JuanP-Lopez/Karina.Api">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JuanP-Lopez&repo=Karina.Api&theme=tokyonight" />
   </a>
@@ -48,7 +48,7 @@
   <a href="https://github.com/JuanP-Lopez/quickpass">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JuanP-Lopez&repo=quickpass&theme=tokyonight" />
   </a>
-</div>
+</div> -->
 
 <hr>
 <h3 align="center">Tech Stack</h3>
